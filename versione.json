@@ -1,0 +1,19 @@
+{
+ "versione": 1798920870,
+ "app": 1,
+ "apk": 1,
+ "pacchi": [
+  {
+   "nome": "pagine-1798920870",
+   "byte": 366382,
+   "sha256": "3ec3bc6ce8b9923062a92ff9b4228ca1ef39a50fd92ea0cb501b2aa8d4d6e170",
+   "contenuto": "ebbf98a6b0bf2722f73499fd32116ed0c950e94fadd49431e729830a384f354b"
+  },
+  {
+   "nome": "squadre-1798920870",
+   "byte": 3160624,
+   "sha256": "ff7cae8c35315f324275f0ab2d574784bb3687fbec885dd4c887535d3edfb56c",
+   "contenuto": "6323bf48025ec396adfc3fb037a97710e83b5f51e83b041030a638907abbaaa4"
+  }
+ ]
+}
